@@ -1,5 +1,3 @@
-## PatternGuide Documentation Syntax
-
 PatternGuide's documentation syntax is meant to cover the entirety of the system. The goal, to create a living style guide tied to in-code documentation as well as Markdown files you decide on, with menu systems based on your easy configurations.
 
 The approach to documentation inside PatternGuide has been one focused on integrating the process into normal workflows, whenever possible. This is easier on the development side. However, interesting features in PatternGuide (annotations layer, designer UI tool, etc) that are easily driven within Markdown documentation make the process easy for interaction and visual designers to add specs and integrate as part of their normal workflows.
